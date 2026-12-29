@@ -31,6 +31,8 @@
 
 
 
+
+- [美国进口新规 1 月 5 日起，中国人开的美国公司还算美国进口商吗？](docs/2026-12-29_us-importer-of-record-rule-2027-chinese-owned-us-company.md) · 2026-12-29
 - [不会英语，中文注册美国公司要多少钱？4 样资料就能办](docs/2026-12-28_form-us-company-in-chinese-where-what-cost.md) · 2026-12-28
 - [注册美国公司，付了钱没办成能退吗？分 5 种情况说清](docs/2026-12-30_us-company-registration-refund-5-cases.md) · 2026-12-30
 - [自己办美国公司和找人代办，差在哪 6 步、各花多少？](docs/2026-12-25_diy-vs-agency-us-company-steps-and-cost.md) · 2026-12-25
