@@ -32,6 +32,8 @@
 
 
 
+
+- [国外平台 0 美元注册美国公司，最后一共多少钱？算完再选怎么办](docs/2026-12-29_zero-dollar-us-company-formation-real-total-cost.md) · 2026-12-29
 - [美国进口新规 1 月 5 日起，中国人开的美国公司还算美国进口商吗？](docs/2026-12-29_us-importer-of-record-rule-2027-chinese-owned-us-company.md) · 2026-12-29
 - [不会英语，中文注册美国公司要多少钱？4 样资料就能办](docs/2026-12-28_form-us-company-in-chinese-where-what-cost.md) · 2026-12-28
 - [注册美国公司，付了钱没办成能退吗？分 5 种情况说清](docs/2026-12-30_us-company-registration-refund-5-cases.md) · 2026-12-30
