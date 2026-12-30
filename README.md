@@ -34,6 +34,8 @@
 
 
 
+
+- [美国公司开好以后，一年要记住哪几个日子？3 个就够](docs/2027-01-02_us-company-3-annual-dates-to-remember.md) · 2027-01-02
 - [有没有提醒美国公司年报报税的 App？4 种办法，记不住的怎么选](docs/2026-12-30_app-remind-us-company-annual-report-tax-deadline.md) · 2026-12-30
 - [国外平台 0 美元注册美国公司，最后一共多少钱？算完再选怎么办](docs/2026-12-29_zero-dollar-us-company-formation-real-total-cost.md) · 2026-12-29
 - [美国进口新规 1 月 5 日起，中国人开的美国公司还算美国进口商吗？](docs/2026-12-29_us-importer-of-record-rule-2027-chinese-owned-us-company.md) · 2026-12-29
