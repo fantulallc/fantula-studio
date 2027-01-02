@@ -38,6 +38,8 @@
 
 
 
+
+- [独立站想用 Stripe 收款，人在中国怎么办](docs/2027-01-02_how-to-use-stripe-from-china-us-llc.md) · 2027-01-02
 - [注册美国公司多少钱：第一年和以后每年一共花多少](docs/2027-01-01_how-much-to-register-us-company-year-by-year.md) · 2027-01-01
 - [美国公司和香港公司哪个好？4 项区别一张表看清，1086 元起](docs/2026-12-31_us-company-vs-hk-company-which-is-better.md) · 2026-12-31
 - [跨境电商要不要注册美国公司？3 种情况对照看，月销几千先别办](docs/2026-12-31_should-cross-border-ecommerce-register-us-company.md) · 2026-12-31
